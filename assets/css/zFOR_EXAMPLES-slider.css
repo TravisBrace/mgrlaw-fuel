@@ -1,0 +1,41 @@
+#slider {
+  position:relative;
+  height:40vw;
+}
+
+.slider {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: opacity .6s ease;
+  opacity: 0;
+  /** FOR CROSS FADES **/
+  -web-animation: fadeIn 1.2s linear;
+  animation: fadeIn 1.2s linear;
+}
+
+
+/*********************
+SLIDE ANIMATIONS BELOW
+*********************/
+
+.background-pan-right-left {
+background-size: 110%;
+animation-name: background-pan;
+animation-duration: 13s;}
+
+@keyframes background-pan {
+    0% {background-position:0% 50%;}
+    100% {background-position:100% 50%;}
+}
+
+.fly-in-from-left {
+animation-name: fly-in-from-left;
+animation-duration: .5s;}
+
+@keyframes fly-in-one {
+    0% {left:-80vw;}
+    100% {left:0;}
+}

@@ -1,0 +1,31 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  {% include header-meta-include.html %}
+  {% include header-sitewide-schema.html %}
+<title>Archives | Law Blog</title>
+<meta name="description" content="Complete archives for the blog.">
+</head>
+<body>
+  {% include global-css-includes.html %}
+  <nav>{% include nav.html %}</nav>
+  <nav class="mobile-header">{% include mobilenav.html %}</nav>
+  <div class="titlebar">{% include titlebar.html %}</div>
+  <div class="page-content-container">
+              <style>
+            .post-info{display:block;}
+            a.zilla-likes{display:none;}
+        </style>
+    <nav class="sidebar">{% include sidebar-blog.html %}</nav>
+    <main class="main-content-container">
+        <h1 class="page-title"> Archives</h1> 
+        <section class="content"></section>
+    </main>
+  </div>
+  <footer>{% include footer.html %}</footer>
+  <script src="/assets/js/blog-archives.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<div class="container nav">
+    <div class="submenu">
+      <ul>
+
+            <li>
+              <div class="sidenav-open" onclick="sideNavOpen(this)">+</div>
+              <a class="title" href="/family-law/">Family Law</a>
+               
+            <ul>
+<li><a href="/family-law/family-law-faq/">❖&nbsp;&nbsp;Family Law FAQ</a></li>
+
+<li>
+    <div class="sidenav-open" onclick="sideNavOpen(this)">+</div>
+    <a href="/family-law/divorce/">Divorce</a>
+
+    <ul>              
+        <li><a href="/divorce-modification/">❖  Divorce Modification</a></li>
+        <li><a href="/family-law/divorce-faqs/">❖&nbsp;&nbsp;Divorce FAQs</a></li>
+    </ul>
+</li>
+<li>
+    <div class="sidenav-open" onclick="sideNavOpen(this)">+</div>
+    <a href="/family-law/child-custody/">Child Custody</a>
+
+    <ul>              
+       <li><a href="/family-law/child-custody/laws/">❖&nbsp;Florida Child Custody Laws</a></li>
+        <li><a href="/family-law/child-custody/faqs/">❖  Child Custody FAQS</a></li>
+        <li><a href="/family-law/child-custody/relocation/">❖&nbsp;&nbsp;Child Custody &amp; Relocation</a></li>
+    </ul>
+</li>
+<li>
+    <div class="sidenav-open" onclick="sideNavOpen(this)">+</div>
+    <a href="/family-law/child-support/">Child Support</a>
+
+    <ul>              
+       <li><a href="/family-law/child-support/faqs/">❖  Child Support FAQs</a></li>
+       <li><a href="/family-law/child-support/enforcement/">❖  Child Support Enforcement</a></li>
+    </ul>
+</li>
+<li>
+    <div class="sidenav-open" onclick="sideNavOpen(this)">+</div>
+    <a href="/family-law/real-property-division/">Real Property Division</a>
+
+    <ul>              
+      <li><a href="/family-law/equitable-distribution/">❖&nbsp;&nbsp;Equitable Distribution</a></li>
+      <li><a href="/family-law/hidden-assets-marital-fraud/">❖&nbsp;&nbsp;Hidden Assets &amp; Marital Fraud</a></li>
+    </ul>
+</li>
+<li><a href="/family-law/fathers-rights/">❖&nbsp;Fathers Rights</a></li>
+<li><a href="/family-law/grandparents-rights/">❖&nbsp;Grandparents’ Rights</a></li>
+<li>
+    <div class="sidenav-open" onclick="sideNavOpen(this)">+</div>
+    <a href="/family-law/high-net-worth-divorce/">High Net Worth Divorce</a>
+
+    <ul>              
+      <li><a href="/family-law/business-valuations/">❖&nbsp;&nbsp;Business Valuations</a></li>
+    </ul>
+</li>
+<li><a href="/family-law/lgbt-divorce/child-custody/">❖ LGBT Child Custody</a></li>
+<li><a href="/family-law/lgbt-divorce/">❖&nbsp;&nbsp;LGBT Divorce</a></li>
+<li><a href="/family-law/military-divorce/">❖&nbsp;&nbsp;Military Divorce</a></li>
+<li><a href="/family-law/parenting-plan/">❖ Parenting Plan</a></li>
+<li><a href="/family-law/paternity/">❖&nbsp;&nbsp;Paternity</a></li>
+<li><a href="/family-law/pre-post-nuptial-agreements/">❖&nbsp;&nbsp;Pre &amp; Post Nuptial Agreements</a></li>
+<li><a href="/family-law/unmarried-couples/">❖&nbsp;Unmarried Couples</a></li>
+<li><a href="/family-law/visitation/">❖&nbsp;Visitation</a></li>
+
+</ul>
+</li>
+
+</div>
+
+
+<li>
+    <div class="sidenav-open" onclick="sideNavOpen(this)">+</div>
+    <a href="/criminal-defense/" class="title">Criminal Defense</a>
+<div class="submenu">
+    <ul>              
+       <li><a href="/criminal-defense/domestic-violence/">❖&nbsp;&nbsp;Domestic Violence</a></li>
+       <li> <a href="/criminal-defense/domestic-violence-injunctions/">❖&nbsp;&nbsp;Domestic Violence Injunctions</a></li>
+       <li> <a href="/dui/">❖&nbsp;&nbsp;Drunk Driving (DUI)</a></li>
+       <li> <a href="/criminal-defense/felony-drug-possession-trafficking/">❖&nbsp;&nbsp;Felony Drug Possession &amp; Trafficking</a></li>
+       <li> <a href="/criminal-defense/first-steps-after-an-arrest/">❖ First Steps After an Arrest</a></li>
+       <li> <a href="/criminal-defense/internet-crimes-child-pornography/">❖&nbsp;&nbsp;Internet Crimes &amp; Child Pornography</a></li>
+       <li> <a href="/criminal-defense/mortgage-fraud/">❖&nbsp;&nbsp;Mortgage Fraud</a></li>
+       <li> <a href="/criminal-defense/sex-crimes/">❖&nbsp;&nbsp;Sex Crimes</a></li>
+       <li> <a href="/criminal-defense/solicitation-of-prostitution/">❖&nbsp;&nbsp;Solicitation of Prostitution</a></li>
+       <li> <a href="/criminal-defense/theft/">❖&nbsp;&nbsp;Theft</a></li>
+       <li> <a href="/criminal-defense/underage-dui/">❖&nbsp;&nbsp;Underage DUI</a></li>
+       <li> <a href="/criminal-defense/vehicular-manslaughter/">❖&nbsp;&nbsp;Vehicular Manslaughter</a></li>
+       <li> <a href="/criminal-defense/white-collar-crimes/">❖&nbsp;&nbsp;White Collar Crimes</a></li>
+    </ul>
+</div>
+</li>
+
+    
+    
+    <div class="submenu">
+        
+</div>
+   </div>
+
+
+
+
+
+
+
+
+<script>
+   var sideLinks = document.querySelectorAll('.sidebar a');
+   var titlebar = document.querySelector('.titlebar');
+   for (var i = 0; i < sideLinks.length; i++) {
+       if (window.location.href == sideLinks[i].href) {    
+
+           //this sets styles for the area parent title, styles can be changed to do anything
+           if (sideLinks[i].className == "title") { 
+               sideLinks[i].setAttribute('style', 'text-decoration:underline;');
+	       sideLinks[i].nextElementSibling.setAttribute('style', 'display:block;');
+	       if (sideLinks[i].innerHTML == "Family Law") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background familylaw parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">FAMILY LAW</div>');
+		}
+		if (sideLinks[i].innerHTML == "Criminal Defense") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background criminaldefense parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">CRIMINAL DEFENSE</div>');
+		}
+
+            } else { sideLinks[i].setAttribute('style', 'color:#b11220;');}
+            
+           //this sets styles for the child links, styles can be changed to anything
+           if (sideLinks[i].parentElement.className == "submenu") {
+               sideLinks[i].parentElement.setAttribute('style', 'display:block;');
+		if (sideLinks[i].parentElement.previousElementSibling.innerHTML == "Family Law") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background familylaw parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">FAMILY LAW</div>');
+		}
+		if (sideLinks[i].parentElement.previousElementSibling.innerHTML == "Criminal Defense") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background criminaldefense parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">CRIMINAL DEFENSE</div>');
+		}
+
+
+           } else {
+                sideLinks[i].nextElementSibling.setAttribute('style', 'display:block;');
+           }
+       }
+   }
+</script>
+
+<style>
+    .titlebar .background {
+	height: 100%;
+	width: 100%;
+	position: absolute;
+	z-index: 0;
+	background-size: 103%;
+	background-position: 50%;}
+
+  .titlebar .background.familylaw {background-image: url('/assets/images/family-law-titlebar.jpg');}
+  
+  
+  .titlebar .background.criminaldefense{
+      background-image: url('/assets/images/criminal-defense-titlebar.jpg');
+  }
+
+
+  .titlebar .left {width:53.458vw;position:relative;}
+
+</style>
+
+
+
+
+
+
+
+
+
+<script>
+    function sideNavOpen(e) {
+        e.innerHTML = "-";
+        e.setAttribute('onclick', 'sideNavClose(this)');
+        e.nextElementSibling.nextElementSibling.setAttribute('style', 'display:block;');
+    }
+    
+    function sideNavClose(e) {
+        e.innerHTML = "+";
+        e.setAttribute('onclick', 'sideNavOpen(this)');
+        e.nextElementSibling.nextElementSibling.setAttribute('style', 'display:none;');
+    }
+    
+    var sidelinks = Array.from(document.querySelectorAll('.sidebar a'));
+    for (var i in sidelinks) {
+        if (window.location.href === sidelinks[i].href) {
+            sidelinks[i].setAttribute('style', 'color:#b11220;font-weight:700;');
+            if (sidelinks[i].previousElementSibling !== null && sidelinks[i].previousElementSibling.className === "sidenav-open") {
+                sidelinks[i].previousElementSibling.click();
+            }
+            if (sidelinks[i].parentElement.parentElement.parentElement.children[0] !== null && sidelinks[i].parentElement.parentElement.parentElement.children[0].className === "sidenav-open") {
+                sidelinks[i].parentElement.parentElement.parentElement.children[0].click();
+            }
+            if (sidelinks[i].parentElement.parentElement.parentElement.parentElement.children[0] !== null && sidelinks[i].parentElement.parentElement.parentElement.parentElement.children[0].className === "sidenav-open") {
+                sidelinks[i].parentElement.parentElement.parentElement.parentElement.children[0].click();
+            }
+            if (sidelinks[i].parentElement.parentElement.parentElement.parentElement.parentElement.children[0] !== null && sidelinks[i].parentElement.parentElement.parentElement.parentElement.parentElement.children[0].className === "sidenav-open") {
+                sidelinks[i].parentElement.parentElement.parentElement.parentElement.parentElement.children[0].click();
+            }
+        }
+    }
+</script>
+<style>
+    .sidebar .sidenav-open {
+	position: absolute;
+	float: left;
+	margin-left: -1.5vw;
+	color:white;
+}
+
+.sidebar ul{list-style:none;}
+.sidebar ul ul{list-style:none;}
+
+
+</style>
+
+
+
+

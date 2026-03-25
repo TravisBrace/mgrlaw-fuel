@@ -1,0 +1,34 @@
+# Jekyll Configuration for MGR Law
+
+# Exclude these files from processing
+exclude:
+  - README.md
+  - .gitignore
+  - assets/html/framework-parts/
+  - assets/css/_global-css-includes.html
+  - assets/js/_global-scripts.html
+  - JEKYLL_CONVERSION.md
+  - add_frontmatter.py
+
+# Keep certain files that start with underscore
+keep_files:
+  - assets
+
+# Site settings
+title: "Law Office of Mark G. Rodriguez, P.A."
+description: "Tampa Bay Family Law Attorney & Criminal Defense Lawyer"
+
+# Build settings
+markdown: kramdown
+
+# Include directories
+include:
+  - _includes
+
+# Define defaults - this makes Jekyll process all HTML files with Liquid
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: none

@@ -1,0 +1,118 @@
+<div class="container nav">
+    <a href="/family-law/" class="title">Family Law</a>
+    <div class="submenu">
+          
+        
+        <a href="/family-law/family-law-faq/">❖&nbsp;&nbsp;Family Law FAQ</a>
+        <a href="/family-law/contested-vs-uncontested-divorce/">❖&nbsp;&nbsp;Contested vs. Uncontested Divorce</a>
+        <a href="/family-law/divorce/">❖&nbsp;&nbsp;Divorce</a>
+          <a href="/divorce-modification/">&nbsp;&nbsp;&nbsp;&nbsp;❖  Divorce Modification</a>
+          <a href="/family-law/divorce-faqs/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;&nbsp;Divorce FAQs</a>
+          <a href="/family-law/divorce/high-conflict/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;&nbsp;High Conflict Divorce</a>
+        <a href="/family-law/alimony/">❖  Alimony</a>
+          <a href="/family-law/factors-affecting-spousal-support/">&nbsp;&nbsp;&nbsp;&nbsp;❖ Factors that May Affect Spousal Support</a>
+          <a href="/family-law/alimony-child-support-modifications/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;&nbsp;Alimony &amp; Child Support Modifications</a>
+        <a href="/family-law/child-custody/">❖&nbsp;&nbsp;Child Custody</a>
+          <a href="/family-law/child-custody/laws/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;Florida Child Custody Laws</a>
+          <a href="/family-law/child-custody/faqs/">&nbsp;&nbsp;&nbsp;&nbsp;❖  Child Custody FAQS</a>
+          <a href="/family-law/child-custody/relocation/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;&nbsp;Child Custody &amp; Relocation</a> 
+        <a href="/family-law/child-support/">❖&nbsp;&nbsp;Child Support</a>
+          <a href="/family-law/child-support/enforcement/">&nbsp;&nbsp;&nbsp;&nbsp;❖  Child Support Enforcement</a>
+          <a href="/family-law/child-support/faqs/">&nbsp;&nbsp;&nbsp;&nbsp;❖  Child Support FAQs</a>
+          <a href="/family-law/child-custody/modification/">&nbsp;&nbsp;&nbsp;&nbsp;❖  Time-Sharing Modification</a>
+	<a href="/family-law/real-property-division/">❖&nbsp;&nbsp;Real Property Division</a>	
+          <a href="/family-law/equitable-distribution/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;&nbsp;Equitable Distribution</a>
+          <a href="/family-law/hidden-assets-marital-fraud/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;&nbsp;Hidden Assets &amp; Marital Fraud</a>
+        <a href="/family-law/fathers-rights/">❖&nbsp;Fathers Rights</a>
+        <a href="/family-law/grandparents-rights/">❖&nbsp;Grandparents’ Rights</a>
+        <a href="/family-law/high-net-worth-divorce/">❖&nbsp;&nbsp;High Net Worth Divorce</a>
+          <a href="/family-law/business-valuations/">&nbsp;&nbsp;&nbsp;&nbsp;❖&nbsp;&nbsp;Business Valuations</a>
+        <a href="/family-law/lgbt-divorce/child-custody/">❖ LGBT Child Custody</a>
+        <a href="/family-law/lgbt-divorce/">❖&nbsp;&nbsp;LGBT Divorce</a>
+        <a href="/family-law/military-divorce/">❖&nbsp;&nbsp;Military Divorce</a>
+        <a href="/family-law/parenting-plan/">❖ Parenting Plan</a>
+        <a href="/family-law/paternity/">❖&nbsp;&nbsp;Paternity</a>
+        <a href="/family-law/pre-post-nuptial-agreements/">❖&nbsp;&nbsp;Pre &amp; Post Nuptial Agreements</a>
+        <a href="/family-law/unmarried-couples/">❖&nbsp;Unmarried Couples</a>
+        <a href="/family-law/visitation/">❖&nbsp;Visitation</a>
+    </div>
+    <a href="/criminal-defense/" class="title">Criminal Defense</a>
+    <div class="submenu">
+        <a href="/criminal-defense/domestic-violence/">❖&nbsp;&nbsp;Domestic Violence</a>
+        <a href="/criminal-defense/domestic-violence-injunctions/">❖&nbsp;&nbsp;Domestic Violence Injunctions</a>
+        <a href="/dui/">❖&nbsp;&nbsp;Drunk Driving (DUI)</a>
+        <a href="/criminal-defense/felony-drug-possession-trafficking/">❖&nbsp;&nbsp;Felony Drug Possession &amp; Trafficking</a>
+        <a href="/criminal-defense/first-steps-after-an-arrest/">❖ First Steps After an Arrest</a>
+        <a href="/criminal-defense/internet-crimes-child-pornography/">❖&nbsp;&nbsp;Internet Crimes &amp; Child Pornography</a>
+        <a href="/criminal-defense/mortgage-fraud/">❖&nbsp;&nbsp;Mortgage Fraud</a>
+        <a href="/criminal-defense/sex-crimes/">❖&nbsp;&nbsp;Sex Crimes</a>
+        <a href="/criminal-defense/solicitation-of-prostitution/">❖&nbsp;&nbsp;Solicitation of Prostitution</a>
+        <a href="/criminal-defense/theft/">❖&nbsp;&nbsp;Theft</a>
+        <a href="/criminal-defense/underage-dui/">❖&nbsp;&nbsp;Underage DUI</a>
+        <a href="/criminal-defense/vehicular-manslaughter/">❖&nbsp;&nbsp;Vehicular Manslaughter</a>
+        <a href="/criminal-defense/white-collar-crimes/">❖&nbsp;&nbsp;White Collar Crimes</a>
+    </div>
+</div>
+
+
+<script>
+   var sideLinks = document.querySelectorAll('.sidebar a');
+   var titlebar = document.querySelector('.titlebar');
+   for (var i = 0; i < sideLinks.length; i++) {
+       if (window.location.href == sideLinks[i].href) {    
+
+           //this sets styles for the area parent title, styles can be changed to do anything
+           if (sideLinks[i].className == "title") { 
+               sideLinks[i].setAttribute('style', 'text-decoration:underline;');
+	       sideLinks[i].nextElementSibling.setAttribute('style', 'display:block;');
+	       if (sideLinks[i].innerHTML == "Family Law") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background familylaw parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">FAMILY LAW</div>');
+		}
+		if (sideLinks[i].innerHTML == "Criminal Defense") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background criminaldefense parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">CRIMINAL DEFENSE</div>');
+		}
+
+            } else { sideLinks[i].setAttribute('style', 'color:#b11220;');}
+            
+           //this sets styles for the child links, styles can be changed to anything
+           if (sideLinks[i].parentElement.className == "submenu") {
+               sideLinks[i].parentElement.setAttribute('style', 'display:block;');
+		if (sideLinks[i].parentElement.previousElementSibling.innerHTML == "Family Law") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background familylaw parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">FAMILY LAW</div>');
+		}
+		if (sideLinks[i].parentElement.previousElementSibling.innerHTML == "Criminal Defense") {
+		  document.querySelector('.titlebar').insertAdjacentHTML ('afterbegin', '<div class="background criminaldefense parallax-background"></div>');
+		  document.querySelector('.titlebar .left').insertAdjacentHTML('afterbegin', '<div class="title">CRIMINAL DEFENSE</div>');
+		}
+
+
+           } else {
+                sideLinks[i].nextElementSibling.setAttribute('style', 'display:block;');
+           }
+       }
+   }
+</script>
+
+<style>
+    .titlebar .background {
+	height: 100%;
+	width: 100%;
+	position: absolute;
+	z-index: 0;
+	background-size: 103%;
+	background-position: 50%;}
+
+  .titlebar .background.familylaw {background-image: url('/assets/images/family-law-titlebar.jpg');}
+  
+  
+  .titlebar .background.criminaldefense{
+      background-image: url('/assets/images/criminal-defense-titlebar.jpg');
+  }
+
+
+  .titlebar .left {width:53.458vw;position:relative;}
+
+</style>

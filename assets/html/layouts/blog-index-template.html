@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% include header-meta-include.html %}
+  {% include header-sitewide-schema.html %}
+  <title></title>
+  <meta name="description" content="">
+  <link rel="canonical" href="https://mgrlawoffices.com/https://example.com/page.php" />
+</head>
+<body>
+  {% include global-css-includes.html %}
+  <nav>{% include nav.html %}</nav>
+  <nav class="mobile-header">{% include mobilenav.html %}</nav>
+  <div class="titlebar">{% include titlebar.html %}</div>
+  <div class="page-content-container">
+    <nav class="sidebar">{% include sidebar-blog.html %}</nav>
+    <main class="main-content-container">
+        <h1>Page h1 Legal Blog</h1>
+        <article category="category1">
+            <h2>header 2</h2>
+            <p>This is in category1.</p>
+        </article>
+        <article category="category2">
+            <h2>header 2</h2>
+            <p>This is in category2.</p>
+        </article>
+        <article category="category3">
+            <h2>header 2</h2>
+            <p>This is in category3.</p>
+        </article>
+        <article category="category4">
+            <h2>header 2</h2>
+            <p>This is in category4.</p>
+        </article>
+        
+    </main>
+  </div>
+  <footer>{% include footer.html %}</footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    {% include header-meta-include.html %}
+    {% include header-sitewide-schema.html %}
+    <title>Categories | Law Blog</title>
+    <meta name="description" content="Categories for the blog.">
+</head>
+<body class="blogIndexPage">
+  {% include global-css-includes.html %}
+  <nav>{% include nav.html %}</nav>
+  <nav class="mobile-header">{% include mobilenav.html %}</nav>
+  <div class="titlebar">{% include titlebar.html %}</div>
+  <div class="page-content-container">
+    <nav class="sidebar">{% include sidebar-blog.html %}</nav>
+    <main class="main-content-container">
+                <style>
+            .post-info{display:block;}
+            a.zilla-likes{display:none;}
+        </style>
+        <div class="column-main" role="main">
+            <h1 class="page-title">Law Archives</h1> 
+            <section class="content" category=""></section>
+        </div>
+    </main>
+  </div>
+  <footer>{% include footer.html %}</footer>
+    <script src="/assets/js/blog-category.js"></script>
+</body>
+</html>

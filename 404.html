@@ -1,0 +1,26 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% include header-meta-include.html %}
+  {% include header-sitewide-schema.html %}
+  <title></title>
+  <meta name="description" content="">
+  <link rel="canonical" href="https://example.com/page.php" />
+</head>
+<body>
+  {% include global-css-includes.html %}
+  <nav>{% include nav.html %}</nav>
+  <nav class="mobile-header">{% include mobilenav.html %}</nav>
+  <div class="titlebar" style="background-image: url('/assets/images/family-law-titlebar.jpg');">{% include titlebar.html %}</div>
+  <div class="page-content-container">
+    <nav class="sidebar"></nav>
+    <main class="main-content-container">
+	<h1>404 Page Not Found</h1>
+	<p>Sorry the page you are looking for isn't available. Go back <a href="/">here.</a></p>
+	</main>
+  </div>
+  <footer>{% include footer.html %}</footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+---
+---
+<script src="/assets/js/mobilescripts.js"></script>
+
+<script src="/assets/js/iframe-lazy-load.js"></script>
+
+<script src="/assets/js/add-active-on-scroll.js"></script>
+
+<script>
+
+//PARALLAX DEFINING VARIABLES
+
+ var parallaxBackground = Array.from(document.querySelectorAll('.parallax-background'));
+
+ //RUN ONCE TO SET INITAL PARALLAX SETTINGS
+
+ for (var i = 0; i < parallaxBackground.length; i++) {
+	parallaxBackground[i].setAttribute('style', 'background-position: 50% ' + (((parallaxBackground[i].getBoundingClientRect().top * 100) / window.innerHeight) / 2) + '%;');
+	
+ }
+
+ //THIS IS THE FUNCTION FOR PARALLAX SCROLLING
+
+ function parallax() {
+	for (var i = 0; i < parallaxBackground.length; i++) {
+	parallaxBackground[i].setAttribute('style', 'background-position: 50% ' + (((parallaxBackground[i].getBoundingClientRect().top * 100) / window.innerHeight) / 2) + '%;');
+ }
+}
+
+ window.addEventListener("scroll", parallax);
+
+
+</script>

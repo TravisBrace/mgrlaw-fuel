@@ -1,0 +1,72 @@
+
+    .parallax-background {background-size:105%;box-shadow:inset 0px 0px 20px 10px rgba(0,0,0,.65);}
+    .parallax-background-child {background-size:105%;box-shadow:inset 0px 0px 20px 10px rgba(0,0,0,.65);}
+    
+    .zoomOnScroll {transform:scale(0);transition:transform .8s ease;}
+    
+    @keyframes scrollZoom {
+        0% {transform:scale(0);}
+        75% {transform:scale(1.05);}
+        100% {transform:scale(1);}
+    }
+    
+    
+/*************************
+  KEYFRAMES and Classes
+*************************/
+
+@keyframes fadeIn {
+    0% {opacity:0;filter:blur(10px);}
+    100% {opacity:1;filter:blur(0px);}
+}
+.fadeIn {opacity:0;filter:blur(10px);}
+.fadeIn.active {animation:fadeIn .5s ease forwards;-webkit-animation:fadeIn .5s ease forwards;}
+
+@keyframes fadeUp {
+    0% {opacity:0;top:2vw;filter:blur(10px);}
+    100% {top:0;opacity:1;filter:blur(0px);}
+}
+.fadeUp {position:relative;opacity:0;top:2vw;filter:blur(10px);}
+.fadeUp.active {animation:fadeUp .5s ease forwards;-webkit-animation:fadeUp .5s ease forwards;}
+
+
+@keyframes fadeDown {
+    0% {opacity:0;bottom:2vw;filter:blur(10px);}
+    100% {opacity:1;bottom:0;filter:blur(0px);}
+}
+
+.fadeDown {position:relative;opacity:0;bottom:2vw;filter:blur(10px);}
+.fadeDown.active {animation:fadeDown .5s ease forwards;-webkit-animation:fadeDown .5s ease forwards;}
+
+@keyframes longSlideFromLeft {
+    0% {left:-100%;}
+    100% {left: 0;}
+}
+
+.longSlideFromLeft {position:relative;left:-100%;opacity:0;filter:blur(10px);}
+.longSlideFromLeft.active {animation:longSlideFromLeft .5s ease forwards;-webkit-animation:longSlideFromLeft .5s ease forwards;}
+
+@keyframes longSlideFromLeftWithBounce {
+        0% {left:-100vw;}
+        75% {left:1vw;}
+        100% {left:0vw;}
+    }
+    
+.longSlideFromLeftWithBounce {position:relative;left:-100vw;transition:left .8s ease;}
+.longSlideFromLeftWithBounce.active {animation:longSlideFromLeftWithBounce .5s ease forwards;-webkit-animation:longSlideFromLeftWithBounce .5s ease forwards;}
+
+
+@keyframes backgroundZoomOut {
+    0% {background-size:120%;}
+    100% {background-size:100%;}
+}
+.backgroundZoomOut {background-size:120%;}
+.backgroundZoomOut.active {animation:backgroundZoomOut .5s ease forwards;-webkit-animation:backgroundZoomOut .5s ease forwards;}
+
+
+@keyframes backgroundZoomIn {
+    0% {background-size:100%;}
+    100% {background-size:120%;}
+}
+.backgroundZoomIn {background-size:100%;}
+.backgroundZoomIn.active {animation:backgroundZoomIn .5s ease forwards;-webkit-animation:backgroundZoomIn .5s ease forwards;}
